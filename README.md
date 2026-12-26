@@ -1,14 +1,24 @@
 <h2>Hi there.</h2>
 
 <p align="center">
-  <img src="https://github.com/falah-bit/falah-bit/blob/0b5a5003cb6f9f694326b5077c60d49eeba2b570/public/bocchi-bocchi-the-rock.gif" alt="image alt" />
+  <img src="public/bocchi-bocchi-the-rock.gif" alt="Bocchi the Rock" />
 </p>
 
-<h2>Abut Me👋</h2>
-<p>Hello there! I'm passionate about technology, gaming, and anime. 
-  
-<h3 align="left">Talk with me:</h3>
-<p align="left">
-<a href="https://fb.com/najmoelfalah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="najmoelfalah" height="30" width="40" /></a>
-<a href="https://instagram.com/najmoelfalah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="najmoelfalah" height="30" width="40" /></a>
+<h2>About Me 👋</h2>
+<p>Hello there! I'm passionate about technology, gaming, and anime.</p>
+
+<h3>Core Skills</h3>
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=php,javascript,python" alt="PHP, JavaScript, Python" />
+</p>
+
+<h3>Knowledge &amp; Tools</h3>
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=laravel,react,tailwindcss,postgresql,pandas,scikitlearn,tensorflow,pytorch,docker,git,linux" alt="Laravel, React, Tailwind CSS, PostgreSQL, Pandas, scikit-learn, TensorFlow, PyTorch, Docker, Git, Linux" />
+</p>
+
+<h3>Talk with me:</h3>
+<p>
+  <a href="https://fb.com/najmoelfalah"><img src="https://skills.syvixor.com/api/icons?i=facebook" alt="Facebook" /></a>
+  <a href="https://instagram.com/najmoelfalah"><img src="https://skills.syvixor.com/api/icons?i=instagram" alt="Instagram" /></a>
 </p>
